@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Habit Tracker</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <h1>🌿 Habit Tracker</h1>
+    <ul>
+      <li><a href="#" onclick="showSection('home')">Home</a></li>
+      <li><a href="#" onclick="showSection('habits')">My Habits</a></li>
+      <li><a href="#" onclick="showSection('progress')">Progress</a></li>
+      <li><a href="#" onclick="showSection('about')">About</a></li>
+      <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+      <li><a href="#" onclick="showSection('signup')">Sign Up</a></li>
+      <li><a href="#" onclick="showSection('login')">Login</a></li>
+      <li><button class="dark-toggle" onclick="toggleDarkMode()">🌙</button></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="page active">
+    <div class="hero">
+      <h1 class="hero-title">🌿 Daily Habit Tracker</h1>
+      <h2>Build Better Habits Every Day <span>🌞</span></h2>
+      <p>Stay consistent and motivated! Track your daily goals with our simple and beautiful habit tracker.</p>
+      <button onclick="showSection('login')">Get Started</button>
+    </div>
+  </section>
+
+  <!-- Habits Section -->
+  <section id="habits" class="page">
+    <h2>My Habits</h2>
+    <div id="habitsList" class="habits-container"></div>
+  </section>
+
+  <!-- Progress Section -->
+  <section id="progress" class="page">
+    <h2>Progress</h2>
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <p id="progressText">50% Completed</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="page">
+    <h2>About</h2>
+    <p>This is a modern Daily Habit Tracker website with interactive habit cards, dark mode, and dynamic progress tracking. Created by Sara Noor.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="page">
+    <h2>Contact</h2>
+    <p>Email: saranoor@example.com</p>
+  </section>
+
+  <!-- Sign Up -->
+  <section id="signup" class="page">
+    <h2>Sign Up</h2>
+    <input type="text" id="signupName" placeholder="Full Name">
+    <input type="email" id="signupEmail" placeholder="Email">
+    <input type="password" id="signupPass" placeholder="Password">
+    <button onclick="signupUser()">Create Account</button>
+    <p>Already have an account? <a href="#" onclick="showSection('login')">Login</a></p>
+  </section>
+
+  <!-- Login -->
+  <section id="login" class="page">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPass" placeholder="Password">
+    <button onclick="loginUser()">Login</button>
+    <p>Don't have an account? <a href="#" onclick="showSection('signup')">Sign Up</a></p>
+  </section>
+
+  <footer>
+    © 2025 Daily Habit Tracker | Designed by Sara Noor
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
